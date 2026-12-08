@@ -3,14 +3,18 @@ name: Sync with upstream
 
 # For forks: merges wled/WLED main into this repository's main (like the "Sync fork" button on GitHub),
 # then builds the result and publishes it as the rolling pre-release "nightly" (Deploy Nightly workflow, beta.yml).
-# Runs once a day and from the Actions tab ("Run workflow"); does nothing when upstream has no new commits.
+# Runs twice a day and from the Actions tab ("Run workflow"); does nothing when upstream has no new commits.
 # A merge conflict fails this workflow; resolve it by hand (Sync fork on GitHub, or a local merge).
 # Upstream changes to files in .github/workflows can only be merged with a token that has the "workflows"
 # permission: add a fine-grained personal access token with Contents and Workflows (read and write) on this
 # repository as the secret SYNC_TOKEN. Without it, GITHUB_TOKEN is used and such merges fail.
 on:
+  # Two daily slots: GitHub can drop a scheduled run under load, and a second run does nothing when
+  # upstream has no new commits. Changing these lines (and merging the change as a user, not as
+  # github-actions[bot]) makes GitHub register the schedule again if it stops firing.
   schedule:
-    - cron: '17 3 * * *' # daily, 03:17 UTC
+    - cron: '41 4 * * *'  # daily, 04:41 UTC
+    - cron: '41 16 * * *' # daily, 16:41 UTC
   workflow_dispatch:
 
 permissions:
