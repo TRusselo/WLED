@@ -66,7 +66,7 @@ Ways to get the page back under the original size, not done: remove the "Changin
 
 
 <p align="center">
-  <img src="/images/wled_logo_akemi.png">
+  <a href="https://kno.wled.ge"><img src="https://s.wled.me/logo.svg" alt="WLED"></a><br>
   <a href="https://github.com/wled-dev/WLED/releases"><img src="https://img.shields.io/github/release/wled-dev/WLED.svg?style=flat-square"></a>
   <a href="https://raw.githubusercontent.com/wled-dev/WLED/main/LICENSE"><img src="https://img.shields.io/github/license/wled-dev/wled?color=blue&style=flat-square"></a>
   <a href="https://wled.discourse.group"><img src="https://img.shields.io/discourse/topics?colorB=blue&label=forum&server=https%3A%2F%2Fwled.discourse.group%2F&style=flat-square"></a>
@@ -80,7 +80,7 @@ Ways to get the page back under the original size, not done: remove the "Changin
 
 A fast and feature-rich firmware for ESP32 microcontrollers to control addressable LEDs — from simple strips to large 2D matrices and HUB75 panels.
 
-Originally created by [Aircoookie](https://github.com/Aircoookie), now maintained by a community of contributors.
+Originally created by [Aircoookie](https://github.com/Aircoookie), now maintained by a community of contributors under the stewardship of the Open Home Foundation.
 
 ## 🤝 Contributing
 
@@ -163,9 +163,13 @@ Join the Discord server to discuss everything about WLED!
 
 Check out the WLED [Discourse forum](https://wled.discourse.group)!
 
-If you'd like to reach the original creator privately: [dev.aircoookie@gmail.com](mailto:dev.aircoookie@gmail.com).
+If you'd like to reach the original creator privately: [christian.schwinne@openhomefoundation.org](mailto:christian.schwinne@openhomefoundation.org).
 
-If WLED brightens up your day, you can [send a gift to Aircoookie via PayPal](https://paypal.me/aircoookie).
+If WLED brightens up your day, you can send a gift to its individual maintainers (sponsor buttons above!) and [support the Open Home Foundation](https://www.openhomefoundation.org/structure/#support-our-work).
+
+<p align="center">
+  <a href="https://openhomefoundation.org"><img src="https://s.wled.me/ohf_project.png" alt="A project from the Open Home Foundation"></a>
+</p>
 
 ---
 
